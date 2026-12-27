@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Jon
 
-<!--
-**Jcarballo29/Jcarballo29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineering sophomore at Cal State Fullerton.
 
-Here are some ideas to get you started:
+FSAE aero and composites with Titan Racing. President of the ASME Student Section.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm learning
+
+CFD with OpenFOAM and Ansys Fluent. I use AI tools to help me set up cases, and I'm working on checking the results myself.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jonathan-carballo)
